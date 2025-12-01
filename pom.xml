@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>jp.co.extreme</groupId>
+  <artifactId>poi-helper</artifactId>
+  <version>0.8.0</version>
+  <name>poi-helper</name>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven.compiler.source>8</maven.compiler.source>
+    <maven.compiler.target>8</maven.compiler.target>
+  </properties>
+
+  <dependencies>
+
+    <dependency>
+      <groupId>org.apache.ant</groupId>
+      <artifactId>ant</artifactId>
+      <version>1.10.15</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.bcel</groupId>
+      <artifactId>bcel</artifactId>
+      <version>6.11.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.commons</groupId>
+      <artifactId>commons-lang3</artifactId>
+      <version>3.20.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+      <version>2.25.2</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi</artifactId>
+      <version>5.5.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi</artifactId>
+      <version>5.5.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml</artifactId>
+      <version>5.5.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>commons-net</groupId>
+      <artifactId>commons-net</artifactId>
+      <version>3.12.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>com.github.jai-imageio</groupId>
+      <artifactId>jai-imageio-core</artifactId>
+      <version>1.4.0</version>
+    </dependency>
+
+    <dependency>
+      <groupId>com.google.zxing</groupId>
+      <artifactId>core</artifactId>
+      <version>3.5.3</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.openjfx</groupId>
+      <artifactId>javafx-maven-plugin</artifactId>
+      <version>0.0.8</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_base</artifactId>
+      <version>0.8.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_base_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_html</artifactId>
+      <version>0.8.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_html_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_awt</artifactId>
+      <version>0.9.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_awt_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_swing</artifactId>
+      <version>0.8.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_swing_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_shape</artifactId>
+      <version>0.8.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_shape_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_doc</artifactId>
+      <version>0.9.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_doc_0.8.0.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme_poi</artifactId>
+      <version>0.8.0-SNAPSHOT</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/extreme_poi_0.8.0.jar</systemPath>
+    </dependency>
+
+  </dependencies>
+
+</project>
