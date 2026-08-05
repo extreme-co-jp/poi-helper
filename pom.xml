@@ -2,8 +2,8 @@
 
   <modelVersion>4.0.0</modelVersion>
   <groupId>jp.co.extreme</groupId>
-  <artifactId>poi-helper</artifactId>
-  <version>0.8.0</version>
+  <artifactId>poi-helper-examples</artifactId>
+  <version>0.8.5</version>
   <name>poi-helper</name>
 
   <properties>
@@ -34,6 +34,12 @@
     </dependency>
 
     <dependency>
+      <groupId>commons-net</groupId>
+      <artifactId>commons-net</artifactId>
+      <version>3.12.0</version>
+    </dependency>
+
+    <dependency>
       <groupId>org.apache.logging.log4j</groupId>
       <artifactId>log4j-core</artifactId>
       <version>2.25.2</version>
@@ -42,25 +48,13 @@
     <dependency>
       <groupId>org.apache.poi</groupId>
       <artifactId>poi</artifactId>
-      <version>5.5.0</version>
-    </dependency>
-
-    <dependency>
-      <groupId>org.apache.poi</groupId>
-      <artifactId>poi</artifactId>
-      <version>5.5.0</version>
+      <version>5.5.1</version>
     </dependency>
 
     <dependency>
       <groupId>org.apache.poi</groupId>
       <artifactId>poi-ooxml</artifactId>
-      <version>5.5.0</version>
-    </dependency>
-
-    <dependency>
-      <groupId>commons-net</groupId>
-      <artifactId>commons-net</artifactId>
-      <version>3.12.0</version>
+      <version>5.5.1</version>
     </dependency>
 
     <dependency>
@@ -76,6 +70,13 @@
     </dependency>
 
     <dependency>
+      <groupId>org.sejda.imageio</groupId>
+      <artifactId>webp-imageio</artifactId>
+      <version>0.1.6</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
       <groupId>org.openjfx</groupId>
       <artifactId>javafx-maven-plugin</artifactId>
       <version>0.0.8</version>
@@ -83,58 +84,58 @@
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_base</artifactId>
-      <version>0.8.0-SNAPSHOT</version>
+      <artifactId>extreme-awt</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_base_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-awt-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_html</artifactId>
-      <version>0.8.0-SNAPSHOT</version>
+      <artifactId>extreme-base</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_html_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-base-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_awt</artifactId>
-      <version>0.9.0-SNAPSHOT</version>
+      <artifactId>extreme-doc</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_awt_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-doc-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_swing</artifactId>
-      <version>0.8.0-SNAPSHOT</version>
+      <artifactId>extreme-html</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_swing_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-html-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_shape</artifactId>
-      <version>0.8.0-SNAPSHOT</version>
+      <artifactId>extreme-poi</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_shape_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-poi-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_doc</artifactId>
-      <version>0.9.0-SNAPSHOT</version>
+      <artifactId>extreme-shape</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_doc_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-shape-0.8.5.jar</systemPath>
     </dependency>
 
     <dependency>
       <groupId>jp.co.extreme</groupId>
-      <artifactId>extreme_poi</artifactId>
-      <version>0.8.0-SNAPSHOT</version>
+      <artifactId>extreme-swing</artifactId>
+      <version>0.8.5</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/lib/extreme_poi_0.8.0.jar</systemPath>
+      <systemPath>${project.basedir}/lib/extreme-swing-0.8.5.jar</systemPath>
     </dependency>
 
   </dependencies>

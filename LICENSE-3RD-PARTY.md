@@ -13,23 +13,23 @@ apache_commons_lang 3.20.0
   Apache License Version 2.0  
   http://commons.apache.org/proper/commons-lang/  
 
-apache_log4j 2.25.2  
-  Apache License Version 2.0  
-  http://logging.apache.org/log4j  
-
-apache_commons_logging 1.3.0  
-  Apache License Version 2.0  
-  https://commons.apache.org/proper/commons-logging/  
-
-apache-commons-codec 1.18.0  
-  Apache License Version 2.0  
-  http://commons.apache.org/proper/commons-codec/  
-
 apache_commons_net 3.12  
   Apache License Version 2.0  
   http://commons.apache.org/proper/commons-net/  
 
-apache-poi 5.4.1  
+apache_log4j 2.25.2  
+  Apache License Version 2.0  
+  http://logging.apache.org/log4j  
+
+apache-poi 5.5.1  
   Apache License Version 2.0  
   https://poi.apache.org/  
+
+Java Advanced Imaging  
+  Java Research License (JRL) : Sun Microsystems  
+  https://www.oracle.com/java/technologies/advanced-imaging-api.html  
+
+webp-imageio-0.1.6.jar  
+  Apache License Version 2.0  
+  https://github.com/sejda-pdf/webp-imageio/blob/master/LICENSE  
 
